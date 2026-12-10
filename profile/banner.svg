@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="TECHBLIP LLC. Software and systems development.">
+  <defs>
+    <style>
+      .mono { font-family: 'SFMono-Regular', ui-monospace, 'Menlo', 'Consolas', 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+
+  <!-- window -->
+  <rect x="10" y="10" width="980" height="280" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- title bar -->
+  <circle cx="42" cy="37" r="7" fill="#ff5f56"/>
+  <circle cx="70" cy="37" r="7" fill="#ffbd2e"/>
+  <circle cx="98" cy="37" r="7" fill="#27c93f"/>
+  <text class="mono" x="500" y="42" text-anchor="middle" font-size="16" fill="#6e7681">techblip.io · bash</text>
+  <line x1="10" y1="64" x2="990" y2="64" stroke="#21262d" stroke-width="1"/>
+
+  <!-- body -->
+  <text class="mono" x="50" y="126" font-size="24">
+    <tspan fill="#3fb950">$</tspan><tspan fill="#adb5bd"> techblip --about</tspan>
+  </text>
+
+  <text class="mono" x="50" y="200" font-size="54" font-weight="700" fill="#f0f6fc" letter-spacing="1">TECHBLIP LLC</text>
+  <rect x="470" y="164" width="20" height="44" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+
+  <text class="mono" x="50" y="248" font-size="23" fill="#9aa4af">Software and systems development</text>
+</svg>
